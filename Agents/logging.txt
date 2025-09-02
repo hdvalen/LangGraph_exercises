@@ -1,0 +1,23 @@
+Your Conversation Log:
+You: 
+AI: Hello! How can I assist you today?
+
+You: hola
+AI: ¡Hola! ¿Cómo puedo ayudarte hoy?
+
+You: me llamo valentina
+AI: ¡Encantado de conocerte, Valentina! ¿En qué puedo ayudarte hoy?
+
+You: cuanto es 2*2
+AI: \(2 \times 2 = 4\).
+
+You: cual es la capital de bogota
+AI: Bogotá es la capital de Colombia. Creo que querías preguntar algo más; si es así, por favor aclara tu pregunta y estaré encantado de ayudarte.
+
+You: cual es la capital de santander
+AI: La capital del departamento de Santander en Colombia es Bucaramanga. Si tienes más preguntas, no dudes en decirlo.
+
+You: traduce hola como estas en ingles
+AI: La traducción de "hola, cómo estás" al inglés es "hello, how are you".
+
+End of Conversation
